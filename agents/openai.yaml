@@ -1,0 +1,7 @@
+interface:
+  display_name: "Android UI Design"
+  short_description: "Polished Android UI and UX guidance"
+  default_prompt: "Use $android-ui-design to design or refine an Android app screen while preserving the project's existing UI style."
+
+policy:
+  allow_implicit_invocation: true

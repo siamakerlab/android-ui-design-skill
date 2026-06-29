@@ -1,0 +1,37 @@
+rules:
+  - id: no-hard-coded-visual-values
+    category: theming
+    severity: avoid
+    rationale: Hard-coded colors, shapes, and spacing create drift and make dark mode/adaptive polish fragile.
+    rule: Avoid one-off visual values when a project token or shared component exists.
+    compose: Prefer MaterialTheme colorScheme, typography, shapes, and project spacing tokens.
+  - id: semantic-color-consistency
+    category: theming
+    severity: must
+    rationale: Users learn status meaning through repeated color use.
+    rule: Success, warning, error, selected, disabled, destructive, and primary action colors must keep consistent meaning.
+    compose: Define semantic roles in the theme or local design system instead of ad hoc Color literals.
+  - id: restrained-theme-palette
+    category: theming
+    severity: must
+    rationale: Too many theme colors make Android apps feel noisy and harder to scan.
+    rule: Keep app chrome restrained with neutral surfaces, one main brand/accent hue, and semantic colors only when they carry meaning.
+    compose: Model durable roles in the theme; avoid adding new hue roles per screen.
+  - id: functional-colors-separated
+    category: theming
+    severity: should
+    rationale: Tags, categories, charts, and calendars may need multiple colors, but they should not pollute the app theme.
+    rule: Keep tag/category/chart palettes separate from primary theme colors and use them for recognition or comparison only.
+    compose: Define a separate tagPalette/chartPalette and ensure contrast in light and dark mode.
+  - id: no-random-rainbow-ui
+    category: theming
+    severity: avoid
+    rationale: Random saturated colors make UI look playful or generated when the workflow needs clarity.
+    rule: Avoid using many unrelated saturated colors across navigation, cards, buttons, and icons.
+    compose: Use semantic roles and small functional color marks instead of full-color surfaces.
+  - id: dynamic-color-not-default
+    category: theming
+    severity: avoid
+    rationale: Dynamic color often makes polished apps look muddy, inconsistent, or off-brand, especially in utility, productivity, finance, analytics, and brand-sensitive apps.
+    rule: Do not enable dynamic color by default. Use a deliberate project/brand palette unless the user explicitly requests dynamic color or personalization is a core product value.
+    compose: Gate dynamic color behind an explicit theme option and preserve fixed brand/status semantic overrides.

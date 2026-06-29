@@ -1,0 +1,127 @@
+{
+  "name": "android-ui-design",
+  "always": [
+    "instructions.md",
+    "references/anti-ai-slop.md",
+    "references/modern-android-ui-trends.md",
+    "references/project-style-inheritance.md",
+    "references/visual-quality-checklist.md",
+    "references/screen-review-engine.md"
+  ],
+  "conditional": {
+    "reference_apps": [
+      "references/reference-app-archetypes.md"
+    ],
+    "app_modernization": [
+      "references/app-ui-modernization.md",
+      "references/android-polish-playbook.md",
+      "references/android-ui-audit-scorecard.md",
+      "references/project-style-inheritance.md",
+      "references/modern-android-ui-trends.md",
+      "references/community-failure-patterns.md",
+      "assets/app-modernization-plan-template.md"
+    ],
+    "polish": [
+      "references/app-ui-modernization.md",
+      "references/android-polish-playbook.md",
+      "references/anti-ai-slop.md",
+      "references/visual-quality-checklist.md",
+      "references/screen-review-engine.md"
+    ],
+    "audit_scorecard": [
+      "references/android-ui-audit-scorecard.md",
+      "assets/ui-audit-template.md"
+    ],
+    "rule_system": [
+      "references/rule-system.md",
+      "rules/anti_patterns.yaml",
+      "rules/spacing.yaml",
+      "rules/navigation.yaml",
+      "rules/accessibility.yaml",
+      "rules/theming.yaml",
+      "rules/motion.yaml"
+    ],
+    "screen_review": [
+      "references/screen-review-engine.md",
+      "references/community-failure-patterns.md",
+      "assets/ui-audit-template.md"
+    ],
+    "modern_android": [
+      "references/modern-android-ui-trends.md",
+      "references/material3-expressive.md"
+    ],
+    "color_system": [
+      "references/color-system.md",
+      "references/palette-examples.md",
+      "rules/theming.yaml"
+    ],
+    "theming": [
+      "references/color-system.md",
+      "references/palette-examples.md",
+      "references/material3-expressive.md",
+      "rules/theming.yaml"
+    ],
+    "adaptive": [
+      "references/adaptive-edge-to-edge.md",
+      "references/layout-failure-bible.md",
+      "rules/insets.yaml"
+    ],
+    "edge_to_edge": [
+      "references/adaptive-edge-to-edge.md",
+      "references/layout-failure-bible.md",
+      "rules/insets.yaml"
+    ],
+    "layout_failures": [
+      "references/layout-failure-bible.md",
+      "references/community-failure-patterns.md",
+      "rules/insets.yaml"
+    ],
+    "admob_layout": [
+      "references/layout-failure-bible.md",
+      "references/community-failure-patterns.md",
+      "rules/insets.yaml"
+    ],
+    "ime_keyboard": [
+      "references/layout-failure-bible.md",
+      "references/community-failure-patterns.md",
+      "rules/insets.yaml"
+    ],
+    "chat_input": [
+      "references/layout-failure-bible.md",
+      "references/community-failure-patterns.md",
+      "rules/insets.yaml"
+    ],
+    "predictive_back": [
+      "references/adaptive-edge-to-edge.md",
+      "references/android-ux-patterns.md"
+    ],
+    "material3_expressive": [
+      "references/material3-expressive.md"
+    ],
+    "compose": [
+      "references/jetpack-compose.md",
+      "references/adaptive-edge-to-edge.md",
+      "references/layout-failure-bible.md",
+      "rules/insets.yaml"
+    ],
+    "xml": [
+      "references/xml-views.md",
+      "references/adaptive-edge-to-edge.md",
+      "references/layout-failure-bible.md",
+      "rules/insets.yaml"
+    ],
+    "components": [
+      "references/components.md",
+      "references/spacing-and-density.md"
+    ],
+    "navigation": [
+      "references/android-ux-patterns.md"
+    ],
+    "review": [
+      "assets/ui-audit-template.md"
+    ],
+    "screen_spec": [
+      "assets/screen-spec-template.md"
+    ]
+  }
+}

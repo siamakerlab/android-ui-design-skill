@@ -1,0 +1,25 @@
+rules:
+  - id: no-landing-page-app-screen
+    category: anti-pattern
+    severity: never
+    rationale: App screens should prioritize task completion, not marketing composition.
+    rule: Do not build routine Android screens as hero title, subtitle, and feature card sections.
+    compose: Use Scaffold content that starts with the user's primary task or data.
+  - id: no-nested-cards
+    category: anti-pattern
+    severity: never
+    rationale: Nested cards add visual noise and make hierarchy harder to scan.
+    rule: Do not place cards inside cards.
+    compose: Use spacing, section labels, dividers, or a single grouped surface instead.
+  - id: no-universal-radius
+    category: anti-pattern
+    severity: avoid
+    rationale: Applying the same large shape everywhere makes UI look generated and weakens component roles.
+    rule: Avoid global large corner radii across all containers and controls.
+    compose: Follow MaterialTheme.shapes or project-local component defaults.
+  - id: no-equal-button-importance
+    category: anti-pattern
+    severity: never
+    rationale: Equal emphasis hides the user's next action.
+    rule: Do not style primary, secondary, and destructive actions with the same emphasis.
+    compose: Use Button, OutlinedButton, TextButton, and destructive styling intentionally.

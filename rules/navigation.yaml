@@ -1,0 +1,19 @@
+rules:
+  - id: adaptive-navigation-surface
+    category: navigation
+    severity: should
+    rationale: Navigation should adapt instead of stretching phone UI on larger screens.
+    rule: Use bottom navigation on compact widths and consider navigation rail or drawer on medium and expanded widths.
+    compose: Prefer NavigationSuiteScaffold or a project-local equivalent when available.
+  - id: transient-ui-back
+    category: navigation
+    severity: must
+    rationale: Back should close transient UI before leaving the screen.
+    rule: Search, sheets, drawers, and dialogs must handle back predictably.
+    compose: Use platform and navigation APIs that preserve predictive back behavior.
+  - id: no-custom-back-stack-by-default
+    category: navigation
+    severity: avoid
+    rationale: Custom stacks often break platform expectations and predictive back.
+    rule: Avoid custom back stacks unless the product workflow requires them.
+    compose: Use Navigation Compose or established project navigation wrappers.

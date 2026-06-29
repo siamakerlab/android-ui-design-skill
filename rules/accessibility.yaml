@@ -1,0 +1,19 @@
+rules:
+  - id: contrast-is-polish
+    category: accessibility
+    severity: must
+    rationale: Low contrast is one of the fastest ways to make UI feel amateur.
+    rule: Text, icons, and state colors must preserve readable contrast in light and dark mode.
+    compose: Prefer theme roles and test disabled, error, selected, and secondary text.
+  - id: semantic-icons
+    category: accessibility
+    severity: must
+    rationale: Screen reader output should match visual meaning.
+    rule: Meaningful icons need labels; decorative icons should be hidden from assistive tech.
+    compose: Set contentDescription or clearAndSetSemantics as appropriate.
+  - id: dynamic-text-survives
+    category: accessibility
+    severity: should
+    rationale: Modern Android UI must survive larger text and localization.
+    rule: Important controls and labels should not overlap or truncate destructively with larger text.
+    compose: Preview or reason through larger font scales and long strings.

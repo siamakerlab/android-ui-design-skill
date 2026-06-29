@@ -1,0 +1,19 @@
+rules:
+  - id: motion-serves-state
+    category: motion
+    severity: must
+    rationale: Android app motion should clarify state, destination, or feedback.
+    rule: Do not add motion that only decorates a routine workflow.
+    compose: Prefer component-native transitions; use AnimatedVisibility or animate*AsState only when state meaning improves.
+  - id: no-bouncy-routine-motion
+    category: motion
+    severity: avoid
+    rationale: Bounce and elastic motion often feel dated or toy-like in utility/productivity apps.
+    rule: Avoid bouncy routine transitions unless the product domain explicitly supports playful motion.
+    compose: Use short, calm easing and respect reduced-motion project patterns.
+  - id: no-load-choreography
+    category: motion
+    severity: never
+    rationale: Users open apps to perform tasks, not watch repeated entrance animations.
+    rule: Do not gate core app content behind decorative page-load choreography.
+    compose: Content should be available immediately; skeletons or progress should preserve context.

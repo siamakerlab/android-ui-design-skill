@@ -1,0 +1,37 @@
+rules:
+  - id: single-top-inset-owner
+    category: insets
+    severity: must
+    rationale: Double-applied status bar padding creates blank header bands; missing padding creates status bar overlap.
+    rule: Each screen must have exactly one owner for the top/status-bar inset.
+    compose: Prefer the TopAppBar or screen Scaffold as owner; do not blindly pass full innerPadding into nested Scaffolds.
+  - id: measured-bottom-stack
+    category: insets
+    severity: must
+    rationale: Ads, bottom navigation, sticky actions, chat inputs, and system navigation often overlap when handled independently.
+    rule: Screens with persistent bottom elements must define one measured bottom stack and pad scroll content by that stack.
+    compose: Put bottom elements in one Scaffold bottomBar or a single measured container; include that height in LazyList contentPadding.
+  - id: no-permanent-ad-spacer
+    category: ads
+    severity: never
+    rationale: Reserving banner space when an ad is hidden creates broken blank gaps.
+    rule: Do not keep permanent AdMob spacer height when the ad is absent, disabled, removed, or failed to load.
+    compose: Render the banner slot only when visible or animate/collapse the measured container to zero.
+  - id: ime-padding-once
+    category: ime
+    severity: must
+    rationale: Applying keyboard padding at multiple levels creates jumps and phantom gaps.
+    rule: IME padding must be applied at one boundary only.
+    compose: Apply imePadding to the sticky input/bottom stack boundary or root container, not both.
+  - id: chat-input-above-ime
+    category: ime
+    severity: must
+    rationale: Chat input hidden by keyboard makes the screen unusable.
+    rule: Chat input must remain visible and usable above the keyboard.
+    compose: Message list contentPadding must include input height; input container should move with IME.
+  - id: snackbar-bottom-stack-awareness
+    category: feedback
+    severity: should
+    rationale: Snackbars frequently overlap bottom navigation, ads, or chat inputs.
+    rule: Snackbar position should account for the current bottom stack.
+    compose: Use Scaffold snackbarHost with a bottom stack-aware layout or established project scaffold.

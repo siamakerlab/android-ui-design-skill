@@ -1,0 +1,19 @@
+rules:
+  - id: spacing-groups-by-relationship
+    category: spacing
+    severity: must
+    rationale: Spacing should communicate relationships before decoration is added.
+    rule: Related items must be closer than unrelated items.
+    compose: Prefer Arrangement.spacedBy with project spacing tokens.
+  - id: no-padding-as-polish
+    category: spacing
+    severity: avoid
+    rationale: Extra padding often hides weak hierarchy and reduces scan speed.
+    rule: Avoid increasing padding simply to make a screen feel premium.
+    compose: Preserve existing app density unless readability or touch targets require change.
+  - id: stable-touch-targets
+    category: spacing
+    severity: must
+    rationale: Android controls need reliable touch areas across devices and text sizes.
+    rule: Interactive controls must preserve practical 48dp touch targets where feasible.
+    compose: Use minimumInteractiveComponentSize or explicit min size when local patterns allow.
