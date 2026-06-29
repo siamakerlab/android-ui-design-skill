@@ -2,6 +2,8 @@
 
 Use this reference whenever a screen has AdMob ads, bottom navigation, sticky bottom actions, chat/message input, forms, IME behavior, edge-to-edge, top app bars, or status bar handling. These failures are release blockers because they make the final UI look broken even when the components are individually well designed.
 
+For SDK setup, adaptive banner code, interstitial lifecycle, test IDs, and foldable-safe show checks, also read `admob-ads.md`. This file covers layout ownership; `admob-ads.md` covers correct AdMob implementation.
+
 ## Contents
 
 - Purpose
@@ -83,6 +85,7 @@ Why it happens:
 
 Rules:
 
+- Use `AdSize.getLargeAnchoredAdaptiveBannerAdSize(context, widthDp)` with the measured available container width for bottom anchored banners.
 - Ad banner must be part of the measured bottom stack or reserve its own measured height.
 - Content bottom padding must include the full bottom stack height, not only navigation bars.
 - When ads are hidden or removed, collapse the reserved ad space.

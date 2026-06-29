@@ -1,0 +1,49 @@
+rules:
+  - id: admob-test-ids-during-development
+    category: admob
+    severity: must
+    rationale: Live ads during development can violate AdMob guidance and risk account issues.
+    rule: Use official Google test ad unit IDs in debug, previews, QA, and automated tests.
+    compose: Gate production IDs behind release build configuration.
+  - id: admob-adaptive-banner-width
+    category: admob
+    severity: must
+    rationale: Adaptive banner height depends on the requested width; using the wrong width causes poor sizing and layout gaps.
+    rule: Size anchored adaptive banners from the measured available container width in dp.
+    compose: Calculate width inside the banner container and call AdSize.getLargeAnchoredAdaptiveBannerAdSize(context, widthDp).
+  - id: admob-banner-measured-bottom-stack
+    category: admob
+    severity: must
+    rationale: Banner overlays are the common cause of content, bottom navigation, and gesture bar overlap.
+    rule: Persistent bottom banners must be part of the measured bottom stack, never an unaccounted overlay.
+    compose: Put banner and NavigationBar in one Scaffold bottomBar container so content receives correct innerPadding.
+  - id: admob-collapse-absent-banner
+    category: admob
+    severity: must
+    rationale: Failed, disabled, or removed ads must not leave blank bottom gaps.
+    rule: Collapse the banner slot when ads are disabled, fail to load, or are unavailable.
+    compose: Track failed/disabled state and stop rendering the banner container or set its measured height to zero.
+  - id: admob-destroy-adview
+    category: admob
+    severity: must
+    rationale: AdView owns native resources and must be released with the screen/view lifecycle.
+    rule: Destroy banner AdView instances when the composable/view is disposed.
+    compose: Use DisposableEffect(adView) { onDispose { adView.destroy() } }.
+  - id: admob-interstitial-natural-break
+    category: admob
+    severity: must
+    rationale: Interstitials harm UX when shown during active interaction.
+    rule: Show interstitial ads only at natural transition points after user-visible completion.
+    compose: Do not trigger interstitials from tab changes, back presses, text input, or route recomposition.
+  - id: admob-interstitial-current-window-check
+    category: admob
+    severity: must
+    rationale: Foldables, tablets, split-screen, and rotation can change window size after an interstitial is loaded.
+    rule: Check current display/window size immediately before calling interstitial.show(activity).
+    compose: Gate show() with current WindowMetrics width/height; skip medium/expanded or short windows unless placement explicitly allows them.
+  - id: admob-interstitial-one-shot
+    category: admob
+    severity: must
+    rationale: Interstitial ads must not be reused after showing or failing to show.
+    rule: Set FullScreenContentCallback before show, clear the ad reference on show/dismiss/fail, and load the next ad separately.
+    compose: Keep interstitial state in a controller/ViewModel-adjacent owner, not in a recomposing screen body.

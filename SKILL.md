@@ -53,7 +53,8 @@ Read `instructions.md` first for the shared Codex/Claude operating rules. Then l
 - Screen scoring and final review: read `references/screen-review-engine.md`.
 - Current Android UI direction: read `references/modern-android-ui-trends.md`.
 - Adaptive layouts, edge-to-edge, insets, and predictive back: read `references/adaptive-edge-to-edge.md`.
-- Repeated layout failures such as AdMob/bottom navigation/IME/chat input overlap, header gaps, status bar overlap, or double insets: read `references/layout-failure-bible.md` and `rules/insets.yaml`.
+- AdMob implementation, adaptive bottom banners, interstitial placement, test IDs, lifecycle cleanup, and foldable-safe display checks: read `references/admob-ads.md` and `rules/admob.yaml`.
+- Repeated layout failures such as AdMob/bottom navigation/IME/chat input overlap, header gaps, status bar overlap, or double insets: read `references/layout-failure-bible.md`, `references/admob-ads.md`, `rules/insets.yaml`, and `rules/admob.yaml`.
 - Community-observed vibe-coding UI failures and visual verification gates: read `references/community-failure-patterns.md`.
 - Existing app style inheritance: read `references/project-style-inheritance.md`.
 - App-wide UI analysis, modernization, and polishing: read `references/app-ui-modernization.md`.

@@ -26,7 +26,8 @@ Conditionally inject:
 - XML task: `references/xml-views.md`
 - Current UI modernization task: `references/modern-android-ui-trends.md`, `references/material3-expressive.md`
 - Android 15+, tablet, foldable, navigation, or layout task: `references/adaptive-edge-to-edge.md`
-- AdMob, bottom navigation, sticky bottom actions, chat input, soft keyboard, header gap, status bar overlap, or unexplained bottom gap task: `references/layout-failure-bible.md`, `rules/insets.yaml`
+- AdMob implementation, adaptive banner, interstitial, ad ID, or ad lifecycle task: `references/admob-ads.md`, `rules/admob.yaml`, `references/layout-failure-bible.md`, `rules/insets.yaml`
+- AdMob overlap, bottom navigation, sticky bottom actions, chat input, soft keyboard, header gap, status bar overlap, or unexplained bottom gap task: `references/layout-failure-bible.md`, `references/admob-ads.md`, `rules/insets.yaml`, `rules/admob.yaml`
 - Vibe-coding UI iteration, repeated failed fixes, or "AI broke the UI" task: `references/community-failure-patterns.md`
 - Component or visual polish task: `references/components.md`, `references/spacing-and-density.md`
 - Flow or navigation task: `references/android-ux-patterns.md`

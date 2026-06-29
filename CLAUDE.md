@@ -41,6 +41,7 @@ For review requests, return:
 - `references/screen-review-engine.md`: score and revise screens before final output.
 - `references/modern-android-ui-trends.md`: current Android UI direction.
 - `references/adaptive-edge-to-edge.md`: adaptive layout, insets, edge-to-edge, predictive back.
+- `references/admob-ads.md`: implement AdMob setup, adaptive bottom banners, interstitials, test IDs, lifecycle cleanup, and foldable-safe show checks.
 - `references/layout-failure-bible.md`: prevent common broken layouts such as AdMob, bottom navigation, IME, chat input, status bar, and header gap failures.
 - `references/community-failure-patterns.md`: community-observed vibe-coding UI failure modes and verification gates.
 - `references/project-style-inheritance.md`: preserving project style.

@@ -39,7 +39,8 @@
       "rules/navigation.yaml",
       "rules/accessibility.yaml",
       "rules/theming.yaml",
-      "rules/motion.yaml"
+      "rules/motion.yaml",
+      "rules/admob.yaml"
     ],
     "screen_review": [
       "references/screen-review-engine.md",
@@ -77,8 +78,16 @@
       "rules/insets.yaml"
     ],
     "admob_layout": [
+      "references/admob-ads.md",
       "references/layout-failure-bible.md",
       "references/community-failure-patterns.md",
+      "rules/insets.yaml",
+      "rules/admob.yaml"
+    ],
+    "admob": [
+      "references/admob-ads.md",
+      "references/layout-failure-bible.md",
+      "rules/admob.yaml",
       "rules/insets.yaml"
     ],
     "ime_keyboard": [
